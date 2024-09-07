@@ -1,2 +1,2 @@
 ### Welcome to the Brazilian Fields minecraft mod wiki!
-this is a minecraft mod that adds a lot of brazil themed stuff, including a new dimension and new structures
+this is a minecraft mod that adds a lot of brazil themed stuff, including a new dimension and new structures, the mod explains the things you need to know, there are things that you expect from the item appearance and stuff
